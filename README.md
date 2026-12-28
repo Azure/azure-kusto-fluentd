@@ -317,7 +317,7 @@ The plugin supports dynamic table name resolution using placeholders in the `tab
 | --- | ----------- | ------- |
 | `chunk_keys` | Buffer chunking keys: `tag`, `time`, or `["tag", "time"]` | `["time"]` |
 | `timekey` | Time interval for buffer chunking (seconds) | `86400` (1 day) |
-| `timekey_wait` | Wait time before flushing timekey chunk | `30s` |
+| `timekey_wait` | Wait time before flushing timekey chunk | `600s` (10 minutes) |
 | `timekey_use_utc` | Use UTC for timekey chunking | `true` |
 | `flush_at_shutdown` | Flush buffer at shutdown | `true` |
 | `retry_max_times` | Maximum retry attempts for buffer flush | `5` |
